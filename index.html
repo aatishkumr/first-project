@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Rose Day ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+  margin:0;
+  font-family:Segoe UI, sans-serif;
+  background:linear-gradient(to bottom,#ff4b5c,#ff9a9e);
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:#fff;
+}
+
+.card{
+  background:rgba(255,255,255,0.22);
+  padding:22px;
+  border-radius:22px;
+  width:92%;
+  max-width:390px;
+  box-shadow:0 15px 30px rgba(0,0,0,.35);
+  text-align:center;
+}
+
+.slide{display:none;}
+.slide.active{display:block;}
+
+button{
+  padding:12px 22px;
+  border:none;
+  border-radius:30px;
+  background:#fff;
+  color:#ff4b5c;
+  font-size:16px;
+  cursor:pointer;
+  margin-top:15px;
+}
+
+img{
+  width:100%;
+  border-radius:15px;
+  margin-top:15px;
+}
+
+p{
+  font-size:14px;
+  line-height:1.6;
+  text-align:left;
+}
+
+/* 🔒 Hidden box */
+#hiddenBox{
+  margin-top:15px;
+  padding:15px;
+  border-radius:15px;
+  background:rgba(255,255,255,0.25);
+  backdrop-filter:blur(6px);
+  cursor:pointer;
+  animation:pulse 1.5s infinite;
+}
+@keyframes pulse{
+  0%{transform:scale(1)}
+  50%{transform:scale(1.05)}
+  100%{transform:scale(1)}
+}
+
+/* 🌹 Final Rose */
+.rose{
+  font-size:70px;
+  animation:giveRose 2s ease-in-out infinite;
+}
+@keyframes giveRose{
+  0%{transform:translateY(0)}
+  50%{transform:translateY(-18px)}
+  100%{transform:translateY(0)}
+}
+</style>
+</head>
+
+<body>
+
+<!-- 🎵 AUDIO -->
+<audio id="song" src="WhatsApp Audio 2026-02-07 at 2.18.53 PM.mpeg"></audio>
+
+<div class="card">
+
+<!-- SLIDE 1 -->
+<div class="slide active" id="s1">
+  <h2>🌹 Happy Rose Day 🌹</h2>
+  <p style="text-align:center">A little game… a little surprise 💫</p>
+  <button onclick="go(2)">Start 💖</button>
+</div>
+
+<!-- SLIDE 2 -->
+<div class="slide" id="s2">
+  <h2>🌹 Catch the Rose 🌹</h2>
+  <p style="text-align:center">Try to catch it 😜</p>
+  <button id="roseBtn">Accept Rose 🌹</button>
+</div>
+
+<!-- SLIDE 3 -->
+<div class="slide" id="s3">
+  <h2>❤️ Just For You ❤️</h2>
+  <img src="aatish.jpg.jpeg">
+  <p style="text-align:center">Now listen… 🎵</p>
+  <button onclick="go(4)">Continue 💌</button>
+</div>
+
+<!-- SLIDE 4 -->
+<div class="slide" id="s4">
+  <div id="hiddenBox" onclick="unlock()">
+    🔒 Tap to reveal my heart 💌
+  </div>
+
+  <div id="msg" style="display:none;">
+    <h3 style="text-align:center;">❤️ My Love ❤️</h3>
+
+    
+    <p>
+      Kabhi kabhi sochta hoon, kaise likhun woh sab jo main mehsoos karta hoon…
+      kyunki words hamesha kam pad jaate hain jab baat aapki hoti hai.
+      Still, I want to try — because you deserve to know how deeply,
+      how endlessly, I love you.
+    </p>
+
+    <p>
+      Aap meri zindagi ka woh hissa hain jo maine kabhi plan nahi kiya tha,
+      but now I can’t imagine my life without you.
+      Jab aap saath hoti hain na, duniya thodi slow ho jaati hai,
+      aur jab aap door hoti hain, har second thoda heavy lagta hai.
+      It’s funny how one person can become your peace and your weakness
+      at the same time.
+    </p>
+
+    <p>
+      I love the way you smile, even on days when life is not kind to you.
+      Mujhe pasand hai aapka gussa, aapki care,
+      aapki woh choti-choti baatein jo shayad aap khud notice bhi nahi karti.
+      Aapki awaaz mere liye comfort hai,
+      aur aapki presence mere liye home.
+    </p>
+
+    <p>
+      There are days when I mess up, jab main sab kuch bolna chahta hoon
+      par bol nahi paata.
+      But please remember this — my heart has always been honest with you.
+      Chahe main perfect na hoon,
+      par mera pyaar hamesha pure intentions ke saath aapka raha hai.
+    </p>
+
+    <p>
+      Aapne mujhe pyaar ka matlab sikhaya.
+      Not the movie-type love, but the real one —
+      jisme patience hoti hai, understanding hoti hai,
+      aur saath chalne ka wada hota hai.
+    </p>
+
+    <p>
+      I want to be the person you can trust blindly,
+      the one you can cry with, laugh with, and dream with.
+      Main aapke saath future imagine karta hoon —
+      simple sa, peaceful sa —
+      jahan hum saath milke life ke ups and downs face karein.
+    </p>
+
+    <p>
+      Agar kabhi aapko lage ki aap akeli ho,
+      please yaad rakhna — you are never alone.
+      I choose you, every single day, without any condition.
+    </p>
+
+    <p><b>You are not just someone I love…<br>You are someone I feel.</b></p>
+
+    <p>
+      And I promise, jab tak saans hai,
+      jab tak dil dhadakta hai —
+      <b>aap hamesha mere liye sabse zyada important rahogi.</b>
+    </p>
+
+    <p style="margin-top:20px;text-align:center;">
+      <b>Forever yours,</b><br>❤️
+    </p>
+
+    <p><b>Forever yours ❤️</b></p>
+
+    <button onclick="go(5)">One Last Thing 🌹</button>
+  </div>
+</div>
+
+<!-- SLIDE 5 -->
+<div class="slide" id="s5">
+  <div class="rose">🌹</div>
+  <h2>This Rose Is For You</h2>
+  <p style="text-align:center">
+    No games now…<br>
+    just my heart in my hands ❤️
+  </p>
+</div>
+
+</div>
+
+<script>
+// 🔁 Slide switch
+function go(n){
+  document.querySelectorAll(".slide")
+    .forEach(s=>s.classList.remove("active"));
+  document.getElementById("s"+n).classList.add("active");
+}
+
+// 🌹 Rose game + music
+let t = 0;
+const rb = document.getElementById("roseBtn");
+const song = document.getElementById("song");
+
+rb.addEventListener("mouseover",()=>{
+  if(t < 2){
+    t++;
+    rb.style.transform =
+      `translate(${Math.random()*140-70}px,${Math.random()*140-70}px)`;
+  }
+});
+
+rb.addEventListener("click",()=>{
+  if(t >= 2){
+    song.play();   // 🎵 allowed (real user click)
+    go(3);
+  }
+});
+
+// 🔓 Unlock message
+function unlock(){
+  document.getElementById("hiddenBox").style.display="none";
+  document.getElementById("msg").style.display="block";
+}
+</script>
+
+</body>
+</html>
